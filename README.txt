@@ -1,0 +1,1 @@
+Open this folder in Android Studio and build > Build Bundle(s) / APK(s) > Build APK(s). APK compilation requires Android Studio and Android SDK.
