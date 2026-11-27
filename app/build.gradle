@@ -1,0 +1,1 @@
+plugins { id 'com.android.application' }; android { namespace 'com.careervill.neetmock'; compileSdk 35; defaultConfig { applicationId 'com.careervill.neetmock'; minSdk 23; targetSdk 35; versionCode 1; versionName '1.0' } }
